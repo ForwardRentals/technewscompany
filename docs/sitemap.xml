@@ -16,6 +16,7 @@
 <url><loc>https://technewscompany.com/companies/</loc></url>
 <url><loc>https://technewscompany.com/company/tsmc/</loc></url>
 <url><loc>https://technewscompany.com/company/nvidia/</loc></url>
+<url><loc>https://technewscompany.com/company/openai/</loc></url>
 <url><loc>https://technewscompany.com/company/f5/</loc></url>
 <url><loc>https://technewscompany.com/company/amazon/</loc></url>
 <url><loc>https://technewscompany.com/company/mongodb/</loc></url>
@@ -24,7 +25,6 @@
 <url><loc>https://technewscompany.com/company/apple/</loc></url>
 <url><loc>https://technewscompany.com/company/samsung/</loc></url>
 <url><loc>https://technewscompany.com/company/spacex/</loc></url>
-<url><loc>https://technewscompany.com/company/openai/</loc></url>
 <url><loc>https://technewscompany.com/company/microsoft/</loc></url>
 <url><loc>https://technewscompany.com/company/1password/</loc></url>
 <url><loc>https://technewscompany.com/company/crowdstrike/</loc></url>
@@ -70,6 +70,9 @@
 <url><loc>https://technewscompany.com/company/broadcom/</loc></url>
 <url><loc>https://technewscompany.com/company/industry/</loc></url>
 <url><loc>https://technewscompany.com/news/tsmc-breaks-ground-fifth-arizona-fab-adds-100-billion-265-billion-total/</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://technewscompany.com/news/nvidia-delays-quarterly-10-q-material-weaknesses-internal-controls-huang-investigation/</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://technewscompany.com/news/house-committees-release-jensen-huang-interview-transcript-do-not-recall-138-times/</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://technewscompany.com/news/openai-says-unreleased-model-disproved-smooth-four-dimensional-poincare-conjecture/</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://technewscompany.com/news/nvidia-general-counsel-teter-contradicted-huang-house-lawmakers-say/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://technewscompany.com/news/f5-to-acquire-zenity-700-million-ai-agent-security/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://technewscompany.com/news/aws-anthropic-claude-on-premises-ai-factories-bedrock-managed-agents/</loc><lastmod>2026-12-02</lastmod></url>
