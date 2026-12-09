@@ -15,6 +15,7 @@
 <url><loc>https://technewscompany.com/category/markets/</loc></url>
 <url><loc>https://technewscompany.com/companies/</loc></url>
 <url><loc>https://technewscompany.com/company/tesla/</loc></url>
+<url><loc>https://technewscompany.com/company/amd/</loc></url>
 <url><loc>https://technewscompany.com/company/nvidia/</loc></url>
 <url><loc>https://technewscompany.com/company/amazon/</loc></url>
 <url><loc>https://technewscompany.com/company/tsmc/</loc></url>
@@ -45,7 +46,6 @@
 <url><loc>https://technewscompany.com/company/palo-alto-networks/</loc></url>
 <url><loc>https://technewscompany.com/company/qualcomm/</loc></url>
 <url><loc>https://technewscompany.com/company/snap/</loc></url>
-<url><loc>https://technewscompany.com/company/amd/</loc></url>
 <url><loc>https://technewscompany.com/company/oracle/</loc></url>
 <url><loc>https://technewscompany.com/company/marvell/</loc></url>
 <url><loc>https://technewscompany.com/company/wiz/</loc></url>
@@ -70,8 +70,10 @@
 <url><loc>https://technewscompany.com/company/broadcom/</loc></url>
 <url><loc>https://technewscompany.com/company/industry/</loc></url>
 <url><loc>https://technewscompany.com/news/tesla-spacex-call-off-merger-talks-valuation-disagreement/</loc><lastmod>2026-12-07</lastmod></url>
+<url><loc>https://technewscompany.com/news/amd-acquires-robotec-ai-warsaw-robotics-simulation/</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://technewscompany.com/news/nvidia-2019-mellanox-nonpublic-china-agreement-deepseek-infiniband-scrutiny/</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://technewscompany.com/news/blue-origin-raises-10-billion-first-outside-round-valuation-140-billion/</loc><lastmod>2026-12-07</lastmod></url>
+<url><loc>https://technewscompany.com/news/nvidia-openai-microsoft-notion-reportedly-form-interoperable-context-group-ai-agents/</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://technewscompany.com/news/tsmc-breaks-ground-fifth-arizona-fab-adds-100-billion-265-billion-total/</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://technewscompany.com/news/nvidia-delays-quarterly-10-q-material-weaknesses-internal-controls-huang-investigation/</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://technewscompany.com/news/house-committees-release-jensen-huang-interview-transcript-do-not-recall-138-times/</loc><lastmod>2026-12-04</lastmod></url>
