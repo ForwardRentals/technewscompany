@@ -14,13 +14,14 @@
 <url><loc>https://technewscompany.com/category/deals-funding/</loc></url>
 <url><loc>https://technewscompany.com/category/markets/</loc></url>
 <url><loc>https://technewscompany.com/companies/</loc></url>
+<url><loc>https://technewscompany.com/company/nvidia/</loc></url>
 <url><loc>https://technewscompany.com/company/tesla/</loc></url>
+<url><loc>https://technewscompany.com/company/google/</loc></url>
+<url><loc>https://technewscompany.com/company/microsoft/</loc></url>
 <url><loc>https://technewscompany.com/company/oracle/</loc></url>
 <url><loc>https://technewscompany.com/company/apple/</loc></url>
 <url><loc>https://technewscompany.com/company/openai/</loc></url>
 <url><loc>https://technewscompany.com/company/anthropic/</loc></url>
-<url><loc>https://technewscompany.com/company/nvidia/</loc></url>
-<url><loc>https://technewscompany.com/company/google/</loc></url>
 <url><loc>https://technewscompany.com/company/auterion/</loc></url>
 <url><loc>https://technewscompany.com/company/samsung/</loc></url>
 <url><loc>https://technewscompany.com/company/exa/</loc></url>
@@ -30,7 +31,6 @@
 <url><loc>https://technewscompany.com/company/f5/</loc></url>
 <url><loc>https://technewscompany.com/company/mongodb/</loc></url>
 <url><loc>https://technewscompany.com/company/spacex/</loc></url>
-<url><loc>https://technewscompany.com/company/microsoft/</loc></url>
 <url><loc>https://technewscompany.com/company/1password/</loc></url>
 <url><loc>https://technewscompany.com/company/crowdstrike/</loc></url>
 <url><loc>https://technewscompany.com/company/meta/</loc></url>
@@ -71,7 +71,10 @@
 <url><loc>https://technewscompany.com/company/adobe/</loc></url>
 <url><loc>https://technewscompany.com/company/broadcom/</loc></url>
 <url><loc>https://technewscompany.com/company/industry/</loc></url>
+<url><loc>https://technewscompany.com/news/nvidia-reportedly-halts-china-shipments-export-compliant-chips-rtx-pro-5500-canceled/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://technewscompany.com/news/tesla-says-eu-countries-voted-approve-assisted-driving-software/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://technewscompany.com/news/google-new-york-times-multiyear-ai-licensing-deal-summaries-training/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://technewscompany.com/news/microsoft-copilot-reportedly-passes-80-million-weekly-commercial-users/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://technewscompany.com/news/oracle-q2-fiscal-2027-cloud-revenue-up-80-percent-rpo-falls-to-638-billion/</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://technewscompany.com/news/apple-delays-siri-recap-live-rewind-apple-watch-public-release/</loc><lastmod>2026-12-14</lastmod></url>
 <url><loc>https://technewscompany.com/news/openai-gpt-6-3-astra-launch-persistent-mode-audio-video/</loc><lastmod>2026-12-11</lastmod></url>
